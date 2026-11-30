@@ -1,0 +1,3 @@
+# Spec 150: the publish guard refuses anything outside the allow-list; these never get that far.
+.DS_Store
+old_updates/

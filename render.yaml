@@ -1,0 +1,19 @@
+# Spec 150 part C: the writegood-updates repo as a Render static site. Template: copy it to the root of the public
+# writegood-updates repo (make release-dry-run does, into its temp folder). Raph creates the site and the domain.
+services:
+  - type: web
+    runtime: static
+    name: writegood-updates
+    # Nothing to build: the repo holds the appcast, the DMGs and the page as they're served.
+    buildCommand: "true"
+    staticPublishPath: .
+    domains:
+      - updates.writegood.io
+    headers:
+      # A pulled item disappears at once (spec 150 part C item 3).
+      - path: /appcast.xml
+        name: Cache-Control
+        value: no-cache
+      - path: /staging/appcast.xml
+        name: Cache-Control
+        value: no-cache
