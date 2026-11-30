@@ -1,0 +1,28 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>WriteGood</title>
+        <item>
+            <title>0.1.1</title>
+            <pubDate>Mon, 30 Nov 2026 14:16:21 +0100</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# WriteGood 0.1.1
+
+The first release you can download and keep up to date.
+
+- **Updates built in.** WriteGood checks for new versions on its own (you can turn that off in Settings › Updates), or right away with WriteGood › Check for Updates….
+- **Write in your folders.** Markdown files on disk, a sidebar to find, rename and move them, and a word count at the bottom.
+- **AI where you write.** Improve, Shorten, Expand, Condense, Simplify and more on any selection, an Ask AI composer, synonyms, and Continue writing.
+- **Review and chat.** Review Document in the inspector (with a Reader test and past reviews), a chat sidebar that can suggest edits, and comments in the margin.
+- **Proofreading** while you type, with LanguageTool.
+- **Context dossier.** Reference files per article that the AI reads, and a style guide every AI action follows.
+
+Requires a Mac with Apple silicon and macOS 26.
+]]></description>
+            <enclosure url="https://updates.writegood.io/WriteGood-0.1.1.dmg" length="5900070" type="application/octet-stream" sparkle:edSignature="Hx0MO+r6uszSAr5vV1oXrt4i3gDQjdhR7wCQOQEXk6fVFd6d2+am4O9pkekW+lzQ45FDBa4HP4PU1qjUiG5NDg=="/>
+        </item>
+    </channel>
+</rss>
