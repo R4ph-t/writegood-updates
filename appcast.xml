@@ -3,6 +3,30 @@
     <channel>
         <title>WriteGood</title>
         <item>
+            <title>0.2.0</title>
+            <pubDate>Sun, 06 Dec 2026 15:29:45 +0100</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# WriteGood 0.2.0
+
+A new look, your own AI provider, templates, and images and tables in the editor.
+
+- **Pick your AI provider.** Connect straight to Anthropic, or to OpenAI with Sign in with ChatGPT or an API key, and choose the model for each role in Settings.
+- **Templates.** Keep templates as plain notes, start a document with New from Template, save any document as a template, and review a document against its template.
+- **Interview before drafting.** WriteGood asks a few questions about what you want to write, adapts them to your answers, and ends with an outline.
+- **Images and tables.** Paste or drop images into a document, and edit Markdown tables as tables.
+- **Proofreading built in.** LanguageTool now comes inside the app, so there's nothing to set up. Suggestions open on hover, have keyboard shortcuts, and a fix changes the text directly.
+- **Studio design.** A new look for the editor and Settings, with a full-window Report for reviews.
+- **Also new:** syntax colours in code blocks, Shift-Return for a line break, a Focus button to leave Focus mode, and untitled documents named after their first heading.
+- **Fixes:** a rename in the sidebar keeps unsaved edits, proofreading never wipes out text, and spaces at the end of a line are dropped on save.
+
+Requires a Mac with Apple silicon and macOS 26.
+]]></description>
+            <enclosure url="https://updates.writegood.io/download/WriteGood-0.2.0.dmg" length="220272053" type="application/octet-stream" sparkle:edSignature="goyDD6Mdqz9BIhEKMSZeX+dLpIsOjvjY747W9AOQKW6YsKLiEIEpR6/jDo0/Dkg/x9/tn85s/X79AXKX9hqrDg=="/>
+        </item>
+        <item>
             <title>0.1.1</title>
             <pubDate>Mon, 30 Nov 2026 14:16:21 +0100</pubDate>
             <sparkle:version>2</sparkle:version>
@@ -22,7 +46,7 @@ The first release you can download and keep up to date.
 
 Requires a Mac with Apple silicon and macOS 26.
 ]]></description>
-            <enclosure url="https://updates.writegood.io/WriteGood-0.1.1.dmg" length="5900070" type="application/octet-stream" sparkle:edSignature="Hx0MO+r6uszSAr5vV1oXrt4i3gDQjdhR7wCQOQEXk6fVFd6d2+am4O9pkekW+lzQ45FDBa4HP4PU1qjUiG5NDg=="/>
+            <enclosure url="https://updates.writegood.io/download/WriteGood-0.1.1.dmg" length="5900070" type="application/octet-stream" sparkle:edSignature="Hx0MO+r6uszSAr5vV1oXrt4i3gDQjdhR7wCQOQEXk6fVFd6d2+am4O9pkekW+lzQ45FDBa4HP4PU1qjUiG5NDg=="/>
         </item>
     </channel>
 </rss>
