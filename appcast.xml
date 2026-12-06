@@ -3,6 +3,28 @@
     <channel>
         <title>WriteGood</title>
         <item>
+            <title>0.3.0</title>
+            <pubDate>Sun, 06 Dec 2026 17:32:47 +0100</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# WriteGood 0.3.0
+
+An outline to jump around, a readability score, Mermaid diagrams, and more control over the AI.
+
+- **Outline.** A new Outline tab in the inspector lists the document's headings with the words in each section. Click one to jump there (View › Show Outline, ⌥⌘O).
+- **Readability.** The footer shows how easy the text is to read, with a score for English, French, German, Spanish, Italian, Dutch and Portuguese. View › Show Readability (⌥⌘R) marks hard sentences in orange and very hard ones in red.
+- **Mermaid diagrams.** A `mermaid` code block shows its diagram. Click it to edit the source, and the diagram follows as you type.
+- **AI actions in Settings.** Rename each AI action, and pick its model, reasoning and length. You can also choose which actions show in the AI bar and menus, and open its prompt.
+- **Compare Models.** AI › Compare Models… runs one rewrite on two or three models side by side, blind by default. You keep the one you like.
+- **AI History.** AI › AI History… shows what each action and model did: runs, how often you kept the result, errors, time and cost.
+
+Requires a Mac with Apple silicon and macOS 26.
+]]></description>
+            <enclosure url="https://updates.writegood.io/download/WriteGood-0.3.0.dmg" length="221331581" type="application/octet-stream" sparkle:edSignature="JGEEANuXxhIuiO5GCxPJGABIp6EATr/2CHLX8qhKtoREVXMj2b+Vf4eIc0eD0aoXJddSCcY9e8jVYbnnCCW8Aw=="/>
+        </item>
+        <item>
             <title>0.2.0</title>
             <pubDate>Sun, 06 Dec 2026 15:29:45 +0100</pubDate>
             <sparkle:version>3</sparkle:version>
