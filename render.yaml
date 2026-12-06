@@ -4,11 +4,17 @@ services:
   - type: web
     runtime: static
     name: writegood-updates
-    # Nothing to build: the repo holds the appcast, the DMGs and the page as they're served.
+    # Nothing to build: the repo holds the appcast and the page as they're served (the DMGs are release assets).
     buildCommand: "true"
     staticPublishPath: .
     domains:
       - updates.writegood.io
+    routes:
+      # The DMGs are assets of the downloads release on this repo (too big for git). Render only applies a rule when
+      # no file exists at the path, and answers with a 301.
+      - type: redirect
+        source: /download/*
+        destination: https://github.com/R4ph-t/writegood-updates/releases/download/downloads/*
     headers:
       # A pulled item disappears at once (spec 150 part C item 3).
       - path: /appcast.xml

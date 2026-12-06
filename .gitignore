@@ -1,3 +1,6 @@
 # Spec 150: the publish guard refuses anything outside the allow-list; these never get that far.
 .DS_Store
 old_updates/
+# The DMGs are assets of the downloads release (GitHub refuses files over 100 MiB in git); make release keeps the
+# last three here, make release-stage uploads them.
+*.dmg
