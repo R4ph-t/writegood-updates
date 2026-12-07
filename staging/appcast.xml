@@ -3,6 +3,25 @@
     <channel>
         <title>WriteGood</title>
         <item>
+            <title>0.3.1</title>
+            <pubDate>Mon, 07 Dec 2026 09:09:38 +0100</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# WriteGood 0.3.1
+
+Mermaid diagrams you can switch between views, and code that stays as you type it.
+
+- **Diagram, Code or Split.** Each Mermaid block has a small switch at its top right, as Notion has: the diagram alone, its source alone, or both. Moving the caret through the document no longer opens and closes diagrams, and the diagram no longer redraws under the words as you type them.
+- **A diagram is one piece.** Click it or arrow onto it to select the whole block, and the next arrow moves past it. Press Return or double-click it to edit its source. Right-click a block to switch its view from the menu.
+- **Code stays as typed.** Smart dashes and quotes no longer change code blocks or inline code, so `-->` in a Mermaid block stays an arrow instead of breaking the diagram, and `--flag` and `"strings"` stay straight. Prose still gets them.
+
+Requires a Mac with Apple silicon and macOS 26.
+]]></description>
+            <enclosure url="https://updates.writegood.io/download/WriteGood-0.3.1.dmg" length="221364514" type="application/octet-stream" sparkle:edSignature="x1pChr4xwRgrmhOJTlUzcOzDaKMJUbuycixmRgXIucOkaBRICYklMzPC4/BDXPRQlzJPmYAnPf10DeOj+POLDA=="/>
+        </item>
+        <item>
             <title>0.3.0</title>
             <pubDate>Sun, 06 Dec 2026 17:32:47 +0100</pubDate>
             <sparkle:version>4</sparkle:version>
@@ -47,28 +66,6 @@ A new look, your own AI provider, templates, and images and tables in the editor
 Requires a Mac with Apple silicon and macOS 26.
 ]]></description>
             <enclosure url="https://updates.writegood.io/download/WriteGood-0.2.0.dmg" length="220272053" type="application/octet-stream" sparkle:edSignature="goyDD6Mdqz9BIhEKMSZeX+dLpIsOjvjY747W9AOQKW6YsKLiEIEpR6/jDo0/Dkg/x9/tn85s/X79AXKX9hqrDg=="/>
-        </item>
-        <item>
-            <title>0.1.1</title>
-            <pubDate>Mon, 30 Nov 2026 14:16:21 +0100</pubDate>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# WriteGood 0.1.1
-
-The first release you can download and keep up to date.
-
-- **Updates built in.** WriteGood checks for new versions on its own (you can turn that off in Settings › Updates), or right away with WriteGood › Check for Updates….
-- **Write in your folders.** Markdown files on disk, a sidebar to find, rename and move them, and a word count at the bottom.
-- **AI where you write.** Improve, Shorten, Expand, Condense, Simplify and more on any selection, an Ask AI composer, synonyms, and Continue writing.
-- **Review and chat.** Review Document in the inspector (with a Reader test and past reviews), a chat sidebar that can suggest edits, and comments in the margin.
-- **Proofreading** while you type, with LanguageTool.
-- **Context dossier.** Reference files per article that the AI reads, and a style guide every AI action follows.
-
-Requires a Mac with Apple silicon and macOS 26.
-]]></description>
-            <enclosure url="https://updates.writegood.io/download/WriteGood-0.1.1.dmg" length="5900070" type="application/octet-stream" sparkle:edSignature="Hx0MO+r6uszSAr5vV1oXrt4i3gDQjdhR7wCQOQEXk6fVFd6d2+am4O9pkekW+lzQ45FDBa4HP4PU1qjUiG5NDg=="/>
         </item>
     </channel>
 </rss>
