@@ -3,6 +3,27 @@
     <channel>
         <title>WriteGood</title>
         <item>
+            <title>0.4.0</title>
+            <pubDate>Mon, 07 Dec 2026 14:51:53 +0100</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# WriteGood 0.4.0
+
+Writing rules, a check that every section earns its place, and files you can hand the chat.
+
+- **Writing rules.** The AI now follows 21 writing rules when it rewrites, chats and reviews. You can turn each one on or off in Settings › Writing. With View › Show Writing Rules, the rules a script can check are marked in the text. Click a mark to fix it, rewrite it with AI or ignore it.
+- **Does each section earn its place?** Check Sections in the Outline tab gives every heading a job and a verdict: Earns, Thin, Drifts, Repeats or Empty. Keep checking rechecks the sections you change. Reviews judge it too.
+- **Cut the Fluff.** AI › Cut the Fluff… only deletes. Each cut is a suggestion with its reason, so you accept or reject them one by one or all at once.
+- **Add files from the chat.** The + in the chat's message box (or a file dropped on it) adds Markdown, text or PDF files to the article's dossier, and every AI action reads them from then on. The files show under the message you sent them with. The chat also says plainly what it can and can't see, instead of guessing.
+- **Faster with big folders.** Saving a document no longer makes the sidebar re-read the whole folder or an open search re-read every file.
+
+Requires a Mac with Apple silicon and macOS 26.
+]]></description>
+            <enclosure url="https://updates.writegood.io/download/WriteGood-0.4.0.dmg" length="221698252" type="application/octet-stream" sparkle:edSignature="FZMF0NcgQ1TP5wuX5zMlS9dolK24TNKoiJdnaj2vfok3/ZeUnEkYfmVRwZQrZNrBHYPPx/Wlzst6NVYS/BrxAQ=="/>
+        </item>
+        <item>
             <title>0.3.2</title>
             <pubDate>Mon, 07 Dec 2026 11:42:57 +0100</pubDate>
             <sparkle:version>6</sparkle:version>
@@ -38,28 +59,6 @@ Mermaid diagrams you can switch between views, and code that stays as you type i
 Requires a Mac with Apple silicon and macOS 26.
 ]]></description>
             <enclosure url="https://updates.writegood.io/download/WriteGood-0.3.1.dmg" length="221364514" type="application/octet-stream" sparkle:edSignature="x1pChr4xwRgrmhOJTlUzcOzDaKMJUbuycixmRgXIucOkaBRICYklMzPC4/BDXPRQlzJPmYAnPf10DeOj+POLDA=="/>
-        </item>
-        <item>
-            <title>0.3.0</title>
-            <pubDate>Sun, 06 Dec 2026 17:32:47 +0100</pubDate>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# WriteGood 0.3.0
-
-An outline to jump around, a readability score, Mermaid diagrams, and more control over the AI.
-
-- **Outline.** A new Outline tab in the inspector lists the document's headings with the words in each section. Click one to jump there (View › Show Outline, ⌥⌘O).
-- **Readability.** The footer shows how easy the text is to read, with a score for English, French, German, Spanish, Italian, Dutch and Portuguese. View › Show Readability (⌥⌘R) marks hard sentences in orange and very hard ones in red.
-- **Mermaid diagrams.** A `mermaid` code block shows its diagram. Click it to edit the source, and the diagram follows as you type.
-- **AI actions in Settings.** Rename each AI action, and pick its model, reasoning and length. You can also choose which actions show in the AI bar and menus, and open its prompt.
-- **Compare Models.** AI › Compare Models… runs one rewrite on two or three models side by side, blind by default. You keep the one you like.
-- **AI History.** AI › AI History… shows what each action and model did: runs, how often you kept the result, errors, time and cost.
-
-Requires a Mac with Apple silicon and macOS 26.
-]]></description>
-            <enclosure url="https://updates.writegood.io/download/WriteGood-0.3.0.dmg" length="221331581" type="application/octet-stream" sparkle:edSignature="JGEEANuXxhIuiO5GCxPJGABIp6EATr/2CHLX8qhKtoREVXMj2b+Vf4eIc0eD0aoXJddSCcY9e8jVYbnnCCW8Aw=="/>
         </item>
     </channel>
 </rss>
